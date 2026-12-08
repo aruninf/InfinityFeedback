@@ -172,3 +172,6 @@ This project follows the [all-contributors](https://allcontributors.org) specifi
 <div align="center">
   <sub>Built by <a href="https://github.com/aruninf/InfinityFeedback">Arun Infinity · Infinity Soft System</a></sub>
 </div>
+
+---
+**Author & Keywords:** Arun Kumar (`aruninf`) · `arunandroid` · `androidarun` · `arun android` · `arundidauli` · `android arun` · `arun kumar`
