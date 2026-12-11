@@ -128,10 +128,10 @@
   },
   "devDependencies": {
     "@aws-crypto/sha256-js": "^5.2.0",
-    "@electric-sql/pglite": "^0.5.16",
+    "@electric-sql/pglite": "^0.6.1",
     "@libsql/client": "^0.18.0",
     "@siteping/core": "workspace:*",
-    "@smithy/signature-v4": "^5.7.5",
+    "@smithy/signature-v4": "^5.7.6",
     "drizzle-kit": "^0.31.11",
     "drizzle-orm": "^0.45.4"
   }
