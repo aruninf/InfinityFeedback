@@ -73,7 +73,7 @@
   },
   "dependencies": {
     "@medv/finder": "^4.0.2",
-    "html2canvas-pro": "^2.4.3"
+    "html2canvas-pro": "^2.6.6"
   },
   "devDependencies": {
     "@siteping/adapter-localstorage": "workspace:*",
@@ -81,11 +81,11 @@
     "@siteping/core": "workspace:*",
     "@size-limit/file": "^14.3.0",
     "@testing-library/react": "^16.3.3",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "esbuild": "^0.28.2",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "size-limit": "^14.3.0"
   },
   "peerDependencies": {
